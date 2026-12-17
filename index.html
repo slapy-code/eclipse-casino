@@ -300,6 +300,19 @@ input,select,textarea{user-select:text;-webkit-user-select:text}
 .sheet ul.pl{margin:10px 0 0;padding-left:18px;font-size:13px;line-height:1.55;color:var(--mut)}.sheet ul.pl b{color:var(--gold)}
 .sheet .b.pay{background:linear-gradient(135deg,#ffe29a,#ff9f1c);color:#2a1500;border-color:transparent;font-weight:800;padding:14px}
 .sheet .lkb{background:none;border:0;padding:0;color:var(--gold);font:inherit;text-decoration:underline;cursor:pointer}
+.seg.five{grid-template-columns:repeat(5,1fr)}.seg.five .b{padding-left:2px;padding-right:2px;font-size:11px}
+#evb{margin:8px 0 2px;padding:9px 14px;border-radius:14px;background:linear-gradient(135deg,rgba(139,92,255,.28),rgba(255,79,163,.22));border:1px solid var(--gold);text-align:center;font-size:13px;line-height:1.4;box-shadow:0 0 22px rgba(255,190,60,.18)}
+#evb b{color:var(--gold)}#evb small{display:block;color:var(--mut);font-size:12px}#evb.bad{background:linear-gradient(135deg,rgba(80,10,40,.5),rgba(20,8,40,.6));border-color:var(--lose)}
+.adb{margin:8px 0;min-height:60px;border-radius:12px;overflow:hidden;text-align:center;background:rgba(255,255,255,.03);border:1px dashed var(--line)}
+.adb small{display:block;font-size:10px;color:var(--mut);padding:2px}
+.it .pr{font-size:11px;color:var(--mut);display:block}.it.prem .ic{box-shadow:0 0 0 2px var(--pink),0 0 14px rgba(255,79,163,.5)}
+.it .b.eu{background:linear-gradient(135deg,#635bff,#8b5cff);border-color:#a9a3ff;color:#fff}
+.sw3{display:inline-flex;gap:3px;vertical-align:middle}.sw3 i{width:10px;height:10px;border-radius:50%;display:inline-block}
+#adv{position:fixed;inset:0;z-index:80;display:grid;place-items:center;background:rgba(5,2,11,.92);text-align:center;color:var(--tx);font-size:15px}
+#adv b{display:block;font:900 54px Cinzel,Georgia,serif;color:var(--gold)}
+.ar5 input[type=range]{margin:4px 0 0}.ar5{display:flex;align-items:center;gap:10px}.ar5 b{min-width:62px;text-align:right;color:var(--gold)}
+.ev{padding:10px 12px;border-radius:12px;border:1px solid var(--gold);background:rgba(255,209,102,.08);margin-top:8px;font-size:13px}
+.fg2{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}.fg2 label{font-size:11px;color:var(--mut);display:flex;flex-direction:column;gap:3px}
 #pz{position:fixed;left:50%;top:10px;transform:translateX(-50%);z-index:60;max-width:min(92vw,560px);padding:10px 16px;border-radius:14px;background:rgba(40,20,70,.95);border:1px solid rgba(255,209,102,.5);color:#ffe9b3;font-size:13px;text-align:center;box-shadow:0 8px 30px rgba(0,0,0,.5)}
 .rbs.three{grid-template-columns:repeat(3,1fr)}
 #toast{position:fixed;left:50%;top:calc(14px + env(safe-area-inset-top,0px));transform:translate(-50%,-160%);z-index:70;max-width:min(92vw,460px);padding:12px 18px;border-radius:18px;background:rgba(20,10,42,.96);border:1px solid var(--gold);color:var(--tx);font:700 14px Outfit,sans-serif;box-shadow:0 10px 30px rgba(0,0,0,.6),0 0 24px rgba(255,170,40,.3);transition:transform .35s cubic-bezier(.2,1.2,.4,1);text-align:center;pointer-events:none}
@@ -426,6 +439,8 @@ html.pc .app{padding-bottom:40px}
   <div class="vip"><span id="lvl" role="button" tabindex="0" title="Mon profil"></span><div class="bar"><i id="xp"></i></div></div>
 
   <div class="bulbs"></div><div class="tk"><div id="tk"></div></div><div class="bulbs b2"></div>
+  <div id="evb" hidden></div>
+  <div class="adb" id="adTop" hidden></div>
   <div class="tabs"><button class="tb on" data-g="1">☾ Éclipse</button><button class="tb" data-g="2">🎰 Slots</button><button class="tb" data-g="3">🎡 Roulette</button><button class="tb" data-g="4">♠ Blackjack</button><button class="tb" data-g="5">🎲 Dés</button><button class="tb" data-g="6">☄ Comète</button><button class="tb" data-g="7">✦ Astéroïdes</button><button class="tb" data-g="8">🌠 Pluie stellaire</button><button class="tb" data-g="9">✧ Constellation</button><button class="tb" data-g="10">⇅ Supernova</button><button class="tb" data-g="11">♦ Baccarat</button></div>
   <div class="layout">
   <main class="games">
@@ -529,6 +544,7 @@ html.pc .app{padding-bottom:40px}
     <button class="mu" id="mu">🔊</button><button class="mu" id="adm">⚙️</button><button class="mu" id="lay" aria-label="Changer d’affichage PC / mobile">🖥️</button><button class="mu" id="fs" aria-label="Plein écran"><svg width='18' height='18' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'><path d='M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5'/></svg></button>
   </div>
   <section class="card"><div class="lab"><span>Tes dernières parties</span><b id="acts"></b></div><div id="act"></div></section>
+  <div class="adb" id="adBot" hidden></div>
   <p class="foot kbd">⌨️ Espace : jouer · ← → : changer de jeu · ↑ ↓ : Supernova · T / R / D : Blackjack · Échap : fermer</p>
   <p class="foot" id="ft">Jetons virtuels sans valeur réelle. Retour au joueur d’environ 90 % : l’Éclipse engloutit un tour sur 18, la banque garde l’avantage.</p>
   <p class="foot" id="sft" hidden></p><p class="foot" id="nft" hidden></p>
@@ -561,6 +577,10 @@ html.pc .app{padding-bottom:40px}
 /* ⚙️ CONFIGURATION : l’adresse (Project URL) et la clé publique (anon / publishable key) de ton projet Supabase.
    Laisse vide pour le serveur de test local (node dev/server.mjs). */
 window.ECLIPSE_CONFIG = { url: 'https://jlaeltrvmuzbsdnkixct.supabase.co', key: 'sb_publishable_ClS-wGtd7pNKAyW9W-W9IQ_CGnUfCdI' };
+/* 📺 PUBLICITÉ (Google AdSense) : laisse vide tant que ton compte AdSense n’est pas validé.
+   client : ton identifiant « ca-pub-… » · top / bottom : numéros des blocs d’annonces (bannières)
+   rewarded : true pour activer « Regarder une pub = jetons » avec l’API d’annonces H5 de Google (à demander dans AdSense). */
+window.ECLIPSE_ADS = { client: '', top: '', bottom: '', rewarded: false };
 </script>
 <script>
 (()=>{
@@ -579,7 +599,7 @@ async function api(fn,a){let r,j=null;
  try{j=await r.json()}catch(e){}
  if(!r.ok){const m=(j&&(j.message||j.msg||j.error))||'Erreur du serveur ('+r.status+')';if(m==='AUTH'){kick();throw new Error('Session expirée, reconnecte-toi')}throw new Error(m)}
  if(j&&j.err)throw new Error(j.err);return j||{}}
-function apply(me){if(!me)return;['bal','xp','streak','xb','av','own','st','ach','bok','rok','ex'].forEach(k=>{if(me[k]!==undefined)S[k]=me[k]});S.hist=me.eh||[];if(me.tr!==undefined)TR=me.tr;NAME=me.n;ADM=!!me.adm;CREATED=me.c;ME=true}
+function apply(me){if(!me)return;['bal','xp','streak','xb','av','own','st','ach','bok','rok','ex','eq','adn'].forEach(k=>{if(me[k]!==undefined)S[k]=me[k]});S.hist=me.eh||[];if(me.tr!==undefined)TR=me.tr;NAME=me.n;ADM=!!me.adm;CREATED=me.c;ME=true;if(me.cs)setCS(me.cs);skin()}
 const got=r=>{PEND=r.me;ACHN=r.ach||[];return r.res};
 const fx=()=>{if(PEND){apply(PEND);PEND=null}const a=ACHN;ACHN=[];post(a)};
 function forget(){TOK='';try{localStorage.removeItem('ecl_tok');sessionStorage.removeItem('ecl_tok');sessionStorage.setItem('ecl_skip','1')}catch(e){}}
@@ -636,7 +656,7 @@ function render(){
   const tk=ME&&!S.bok;$('#bonus').disabled=!ME||tk;$('#bonus').textContent=tk?'🎁 Bonus pris ✓':'🎁 Bonus du jour';
   $('#hist').innerHTML=S.hist.map(h=>`<i class="h ${h.r}">${h.r==='w'?'×'+h.m.toFixed(1).replace('.',','):h.r==='e'?'🌑':'✕'}</i>`).join('');
   $('#mu').textContent=mute?'🔇':'🔊';
-  if(window.sr)sr();$('#ft').textContent=`Jetons virtuels sans valeur réelle. Retour au joueur d’environ ${Math.round(S.pf*(1-S.ep)*100)} % : les gains sont calculés à 90 % de leur valeur juste et l’Éclipse engloutit ${(S.ep*100).toFixed(1).replace('.',',')} % des tours, la banque garde l’avantage.`;
+  if(window.sr)sr();$('#ft').textContent=`Jetons virtuels sans valeur réelle. Retour au joueur d’environ ${Math.round(S.pf*(1-S.ep)*100)} % en temps normal : les gains sont calculés à ${Math.round(S.pf*100)} % de leur valeur juste et l’Éclipse engloutit ${(S.ep*100).toFixed(1).replace('.',',')} % des tours. Les événements et les réglages du casino peuvent modifier ces chances.`;
 }
 const setBet=v=>{S.bet=Math.max(1,Math.min(Math.floor(v)||1,Math.max(1,Math.floor(S.bal))));$('#betv').blur();render();save()};
 
@@ -699,32 +719,60 @@ function run(s){
  let p=s.trim().split(/\s+/).filter(Boolean),tg=TG;
  const at=p.findIndex(x=>x[0]==='@');if(at>=0){const n=p[at].slice(1).toLowerCase();p.splice(at,1);if(n==='all'||n==='tous')tg='*';else{const f=ADU.find(x=>x.n.toLowerCase()===n);if(!f){log='✕ Compte « '+esc(n)+' » introuvable';adminView();return}tg=f.k}}
  p=p.map(x=>x.toLowerCase());const c=p[0],n=parseFloat(p[1]);
- if(c==='help'){log='add|sub|set N · xp N · vip · bonus · clear · reset · ban · unban — ajoute @pseudo ou @all pour choisir la cible';adminView();return}
+ if(c==='help'){log='add|sub|set N · xp N · vip · bonus · clear · reset · ban · unban · next w|l|e|m · force w|l · auto · luck −100…100 · trio [case] — ajoute @pseudo ou @all pour choisir la cible';adminView();return}
  if(c==='boom'){boom(140);return}
+ if(c==='next'||c==='force'){adm(c,0,tg,{a:(p[1]||'').slice(0,1)});return}
+ if(c==='luck'){if(!isFinite(n)){log='✕ Exemple : luck 30 ou luck -50';adminView();return}adm(c,0,tg,{n:Math.max(-100,Math.min(100,n))});return}
  adm(c,isFinite(n)&&n>=0?n:0,tg)}
+/* réglages globaux du casino et événements (onglet 🌍 Casino) */
+let ACS=null;
+const EVP=[{name:'Heure de chance',msg:'Les étoiles sont avec vous !',luck:25,xp:1,bonus:1,min:60,i:'🍀'},{name:'Double XP',msg:'Toute l’XP compte double',luck:0,xp:2,bonus:1,min:120,i:'⚡'},
+ {name:'Bonus ×3',msg:'Le bonus du jour est triplé aujourd’hui',luck:0,xp:1,bonus:3,min:1440,i:'🎁'},{name:'Nuit des étoiles',msg:'Chance, XP et bonus en hausse',luck:15,xp:2,bonus:2,min:180,i:'🌟'},
+ {name:'Éclipse noire',msg:'La banque est en forme… prudence',luck:-25,xp:1,bonus:1,min:30,i:'🌑'}];
+async function casLoad(x){try{const r=await api('admin',Object.assign({op:'cfg'},x||{}));ACS=r.cs;setCS(r.cs);render();if(x)log='✓ Réglage enregistré'}catch(e){log='✕ '+esc(e.message)}if(AT==='cas'&&!ov.hidden)adminView()}
+async function evGo(o){log='…';adminView();try{const r=await api('admin',Object.assign({op:'event'},o));ACS=r.cs;setCS(r.cs);render();log=esc(r.msg)}catch(e){log='✕ '+esc(e.message)}adminView()}
+function casV(){const c=ACS;if(!c)return`<p class='hint'>Chargement…</p>`;const ev=c.ev&&c.ev.until>Date.now()?c.ev:null,pf=Math.round(+c.pf*100);
+ const sg=v=>(v>0?'+':v<0?'−':'')+Math.abs(v)+' %';
+ return `<h4>Mode de jeu (tous les joueurs)</h4><div class='seg three'>${[['','🎲 Hasard'],['w','🌟 Tout gagnant'],['l','🌑 Tout perdant']].map(([k,l])=>`<button class='b${c.mode===k?' on':''}' data-md='${k}'>${l}</button>`).join('')}</div>
+ <h4>Chance de tous les joueurs</h4><div class='ar5'><input type='range' id='cl' min='-100' max='100' step='5' value='${c.luck}'><b id='clv'>${sg(+c.luck)}</b></div>
+ <div class='ag t'><button class='b' data-cl='1'>Appliquer</button><button class='b' data-cl0='1'>Remettre à 0</button></div>
+ <p class='hint'>+30 % : 3 parties sur 10 sont forcées gagnantes, le reste au hasard. −30 % : 3 sur 10 forcées perdantes.</p>
+ <h4>Gains du jeu Éclipse</h4><div class='ar5'><input type='range' id='cp' min='50' max='120' step='1' value='${pf}'><b id='cpv'>${pf} %</b></div>
+ <div class='ag t'><button class='b' data-cp='1'>Appliquer</button><button class='b' data-cp0='1'>Normal (90 %)</button></div>
+ <p class='hint'>Multiplicateurs de l’Éclipse calculés à ce pourcentage de leur valeur juste (retour au joueur ≈ ce chiffre × 94,4 %).</p>
+ <h4>Événement</h4>${ev?`<div class='ev'>🎉 <b>${esc(ev.n)}</b> · chance ${sg(+ev.luck)} · XP ×${nf(+ev.xp)} · bonus ×${nf(+ev.bonus)}<br><small>${ev.msg?esc(ev.msg)+' · ':''}se termine le ${dt(ev.until)}</small></div><div class='ag'><button class='b' data-evs='1'>⏹ Arrêter l’événement</button></div>`:`<p class='hint'>Aucun événement en cours.</p>`}
+ <div class='ag'>${EVP.map((e,i)=>`<button class='b' data-evp='${i}'>${e.i} ${esc(e.name)}</button>`).join('')}</div>
+ <h4>Événement sur mesure</h4><input id='en' type='text' maxlength='40' placeholder='Nom (ex : Week-end cosmique)'><input id='em' type='text' maxlength='140' placeholder='Message aux joueurs (facultatif)' style='margin-top:8px'>
+ <div class='fg2'><label>Chance (−100 à +100)<input id='el' type='number' min='-100' max='100' step='5' value='0'></label><label>XP<select id='ex'>${[1,1.5,2,3].map(v=>`<option value='${v}'>×${nf(v)}</option>`).join('')}</select></label>
+ <label>Bonus du jour<select id='eb'>${[1,2,3,5].map(v=>`<option value='${v}'>×${v}</option>`).join('')}</select></label><label>Durée<select id='ed'>${[[15,'15 min'],[30,'30 min'],[60,'1 h'],[180,'3 h'],[720,'12 h'],[1440,'24 h'],[4320,'3 jours'],[10080,'7 jours']].map(([v,l])=>`<option value='${v}'${v===60?' selected':''}>${l}</option>`).join('')}</select></label></div>
+ <button class='b wide' data-evc='1' style='margin-top:8px'>🚀 Lancer l’événement</button>
+ <p class='hint'>Le mode, la chance globale et les événements sont annoncés à tous les joueurs par un bandeau. Les réglages d’un joueur précis (onglet Actions) restent discrets. Tout est noté dans le journal admin.</p>`}
 function adminView(){
  const b=(c,t)=>`<button class='b' data-c='${c}'>${t}</button>`,one=TG!=='*'?uOf(TG):null;
  const box=(l,v,c='')=>`<div class='sx'><small>${l}</small><b class='${c}'>${v}</b></div>`,sgn=v=>(v<0?'−':'+')+'◈ '+fmt(Math.abs(v));
- let h=`<div class='hd'><h3>Panneau admin</h3><button class='b' data-x='1'>Fermer</button></div><div class='seg four'>${[['act','⚡ Actions'],['acc','👥 Comptes'],['his','📜 Parties'],['buy','💳 Achats']].map(([k,l])=>`<button class='b${AT===k?' on':''}' data-at='${k}'>${l}</button>`).join('')}</div>`;
+ let h=`<div class='hd'><h3>Panneau admin</h3><button class='b' data-x='1'>Fermer</button></div><div class='seg five'>${[['act','⚡ Actions'],['cas','🌍 Casino'],['acc','👥 Comptes'],['his','📜 Parties'],['buy','💳 Achats']].map(([k,l])=>`<button class='b${AT===k?' on':''}' data-at='${k}'>${l}</button>`).join('')}</div>`;
  if(AT==='act'){
   h+=`<h4>Cible des actions</h4><select id='tg'><option value='*'>👥 Tous les comptes (${ADU.length})</option>${ADU.map(u=>`<option value='${u.k}'${''+TG===''+u.k?' selected':''}>${esc(u.av)} ${esc(u.n)}${u.n===NAME?' (toi)':''}${u.ban?' · suspendu':''}${u.adm?' · admin':''}</option>`).join('')}</select>
   <div class='bl'>${one?'◈ '+fmt(one.bal)+`<small>${NM[lvOf(one)]} · ${fmt(one.st.n||0)} parties</small>`:'◈ '+fmt(ADU.reduce((a,u)=>a+ +u.bal,0))+`<small>Total · ${ADU.length} compte${ADU.length>1?'s':''}</small>`}</div>
   <h4>Jetons</h4><div class='ag'>${b('add 1000','+1 000')}${b('add 10000','+10 000')}${b('add 100000','+100 000')}${b('add 1000000','+1 000 000')}</div>
   <input id='am' type='number' inputmode='numeric' min='0' placeholder='Montant libre' style='margin-top:8px'><div class='ag t'><button class='b' data-k='add'>Ajouter</button><button class='b' data-k='sub'>Retirer</button><button class='b' data-k='set'>Définir</button></div>
   <h4>Progression et outils</h4><div class='ag'>${b('xp 10000','+10 000 XP')}${b('vip','Rang suivant')}${b('bonus','Recharger le bonus')}${b('clear',armed==='clear'?'Confirmer ?':'Vider l’historique')}${b('boom','Confettis')}${b('reset',armed==='reset'?'Confirmer ?':'Réinitialiser')}</div>
-  <p class='hint'>Les résultats des parties sont tirés au hasard par le serveur et ne peuvent pas être modifiés, même par l’admin : les joueurs qui achètent des jetons doivent pouvoir faire confiance au jeu.</p>
-  <p class='hint'>⚠️ Retirer, définir ou réinitialiser le solde d’un joueur qui a acheté des jetons revient à lui reprendre ce qu’il a payé : à réserver aux cas de triche avérée.</p>
+  <h4>🎯 Contrôle du résultat</h4>${one?`<p class='hint'>État : ${one.fc==='w'?'<b class="pos">toujours gagnant</b>':one.fc==='l'?'<b class="neg">toujours perdant</b>':'hasard'}${one.nx?' · prochaine partie : <b>'+({w:'gagnante',l:'perdante',e:'éclipse',m:'boost ✦'}[one.nx]||one.nx)+'</b>':''}${+one.luck?' · chance '+(one.luck>0?'+':'−')+Math.abs(one.luck)+' %':''}</p>`:''}
+  <div class='ag'>${b('next w','Prochain gagnant')}${b('next l','Prochain perdant')}${b('next e','Prochaine éclipse')}${b('next m','Prochain boost ✦')}${b('force w','Toujours gagner')}${b('force l','Toujours perdre')}${b('auto','Hasard normal')}${b('trio','Déplacer l’éclipse')}</div>
+  <h4>🍀 Chance ${one?'de '+esc(one.n):'de chaque compte'}</h4><div class='ar5'><input type='range' id='ul' min='-100' max='100' step='5' value='${one?+one.luck||0:0}'><b id='ulv'>${one&&+one.luck?(one.luck>0?'+':'−')+Math.abs(one.luck)+' %':'0 %'}</b></div><div class='ag t'><button class='b' data-ul='1'>Appliquer la chance</button></div>
+  <p class='hint'>« Prochain » ne vaut que pour la prochaine partie. « Toujours » reste actif jusqu’à « Hasard normal ». Ces réglages par joueur sont prioritaires sur ceux du casino et restent discrets. Pour tout le casino (mode, chance, événements annoncés), va dans 🌍 Casino.</p>
   ${one?`<h4>Compte de ${esc(one.n)}</h4><input id='apw' type='text' autocomplete='off' placeholder='Nouveau mot de passe (6 caractères min.)'><div class='ag t'><button class='b' data-ac='pw'>Changer le mot de passe</button>${b(one.ban?'unban':'ban',one.ban?'Réactiver':'Suspendre')}<button class='b' data-ac='del'>${armed==='del'?'Confirmer ?':'Supprimer'}</button></div>`:''}
   <h4>Console</h4><input id='acm' type='text' placeholder='ex : add 5000 @pseudo, bonus @all, help' autocapitalize='off' autocomplete='off'>`}
+ else if(AT==='cas')h+=casV();
  else if(AT==='acc'){
-  h+=`<h4>${ADU.length} compte${ADU.length>1?'s':''} · touche un compte pour le cibler</h4>`+(ADU.length?ADU.map(u=>{const s=u.st||{},n=(s.y||0)-(s.b||0);return `<button class='ac${''+u.k===''+TG?' on':''}' data-pick='${u.k}'><span>${esc(u.av)}</span><div><b>${esc(u.n)}${u.n===NAME?'<i>toi</i>':''}${u.adm?'<i>admin</i>':''}${u.ban?'<i class="x">suspendu</i>':''}</b><small>${NM[lvOf(u)]} · ${fmt(s.n||0)} parties · ${fmt(s.w||0)} V / ${fmt(s.l||0)} D · vu ${ago(u.seen)}</small></div><em>◈ ${fmt(u.bal)}<small class='${n<0?'neg':'pos'}'>${sgn(n)}</small></em></button>`}).join(''):`<p class='hint'>Aucun compte pour l’instant.</p>`)+
+  h+=`<h4>${ADU.length} compte${ADU.length>1?'s':''} · touche un compte pour le cibler</h4>`+(ADU.length?ADU.map(u=>{const s=u.st||{},n=(s.y||0)-(s.b||0);return `<button class='ac${''+u.k===''+TG?' on':''}' data-pick='${u.k}'><span>${esc(u.av)}</span><div><b>${esc(u.n)}${u.n===NAME?'<i>toi</i>':''}${u.adm?'<i>admin</i>':''}${u.ban?'<i class="x">suspendu</i>':''}${u.fc==='w'?'<i>gagnant</i>':u.fc==='l'?'<i class="x">perdant</i>':''}${u.nx?'<i>prochain : '+u.nx+'</i>':''}${+u.luck?'<i'+(u.luck<0?' class="x"':'')+'>chance '+(u.luck>0?'+':'')+u.luck+'</i>':''}</b><small>${NM[lvOf(u)]} · ${fmt(s.n||0)} parties · ${fmt(s.w||0)} V / ${fmt(s.l||0)} D · vu ${ago(u.seen)}</small></div><em>◈ ${fmt(u.bal)}<small class='${n<0?'neg':'pos'}'>${sgn(n)}</small></em></button>`}).join(''):`<p class='hint'>Aucun compte pour l’instant.</p>`)+
   `<p class='hint'>Les comptes et l’historique sont enregistrés sur le serveur Supabase, qui fait aussi des sauvegardes.</p>`}
  else if(AT==='buy'){
   if(!AB)h+=`<p class='hint'>Chargement des achats…</p>`;
   else{const t=AB.tot||{},SL={open:'⌛ en cours',paid:'✓ payé',expired:'abandonné',refunded:'↩️ remboursé',disputed:'⚠️ contesté'};
    h+=`<div class='sg'>${box('Ventes · 30 jours',eur(+t.c30||0),'pos')}${box('Achats · 30 jours',fmt(t.n30||0))}${box('Ventes totales',eur(+t.c||0))}${box('Acheteurs',fmt(t.buyers||0))}${box('Remboursés / contestés',fmt(t.nr||0)+' · '+eur(+t.cr||0),(+t.nr)?'neg':'')}</div>
-   <p class='hint'>Montants TTC, avant les frais Stripe. Pour rembourser, passe par le tableau de bord Stripe : les jetons du pack sont alors repris automatiquement.</p>
-   <h4>${AB.err?'✕ '+esc(AB.err):AB.rows.length?'Derniers achats':'Aucun achat pour l’instant'}</h4>`+AB.rows.map(x=>`<div class='hr ${x.s==='paid'?'w':x.s==='refunded'||x.s==='disputed'?'l':'p'}'><b>${esc(x.n)} <span>· ◈ ${fmt(x.ch)}</span></b><em>${eur(+x.c)}</em><i>${dt(x.t)} · ${SL[x.s]||x.s}${+x.tk?' · ◈ '+fmt(x.tk)+' repris':''} · n° ${x.id}</i></div>`).join('')}}
+   <p class='hint'>Ventes de skins premium, montants TTC avant les frais Stripe. Pour rembourser, passe par le tableau de bord Stripe : le skin est alors retiré automatiquement.</p>
+   <h4>${AB.err?'✕ '+esc(AB.err):AB.rows.length?'Derniers achats':'Aucun achat pour l’instant'}</h4>`+AB.rows.map(x=>`<div class='hr ${x.s==='paid'?'w':x.s==='refunded'||x.s==='disputed'?'l':'p'}'><b>${esc(x.n)} <span>· ${esc(x.it||x.pk)}</span></b><em>${eur(+x.c)}</em><i>${dt(x.t)} · ${SL[x.s]||x.s} · n° ${x.id}</i></div>`).join('')}}
  else{
   const fl=AH?AH.rows:[],t=AH?AH.tot||{}:{},o=(v,l,c)=>`<option value='${v}'${''+c===''+v?' selected':''}>${l}</option>`;
   h+=`<h4>Filtres</h4><div class='fg'><select data-hf='u'>${o('*','👥 Tous les comptes',HF.u)}${ADU.map(u=>o(u.k,esc(u.n),HF.u)).join('')}</select><select data-hf='g'>${o('*','🎮 Tous les jeux',HF.g)}${Object.keys(GN).map(g=>o(g,GI[g]+' '+GN[g],HF.g)).join('')}</select><select data-hf='r'>${o('*','Tous les résultats',HF.r)}${o('w','✓ Victoires',HF.r)}${o('l','✕ Défaites',HF.r)}${o('p','= Égalités / mise rendue',HF.r)}</select></div>`;
@@ -750,11 +798,20 @@ $('#adm').onclick=admOpen;
 ov.onclick=e=>{if(e.target===ov)ov.hidden=true};
 sh.addEventListener('click',async e=>{const t=e.target.closest('button');if(!t)return;const d=t.dataset;
 if(d.x){ov.hidden=true;return}
-if(d.at){AT=d.at;armed='';log='';if(AT==='his')admHist();else if(AT==='buy')admBuys();else adminView();return}
+if(d.at){AT=d.at;armed='';log='';if(AT==='his')admHist();else if(AT==='buy')admBuys();else if(AT==='cas'){ACS=null;adminView();casLoad()}else adminView();return}
+if(d.ul){adm('luck',0,null,{n:+$('#ul').value});return}
+if(d.md!==undefined){casLoad({mode:d.md});return}
+if(d.cl){casLoad({luck:+$('#cl').value});return}if(d.cl0){casLoad({luck:0});return}
+if(d.cp){casLoad({pf:+$('#cp').value/100});return}if(d.cp0){casLoad({pf:.9});return}
+if(d.evs){evGo({stop:true});return}
+if(d.evp){const e=EVP[+d.evp];evGo({name:e.name,msg:e.msg,luck:e.luck,xp:e.xp,bonus:e.bonus,min:e.min});return}
+if(d.evc){evGo({name:$('#en').value.trim(),msg:$('#em').value.trim(),luck:+$('#el').value||0,xp:+$('#ex').value,bonus:+$('#eb').value,min:+$('#ed').value});return}
 if(d.pick){TG=d.pick;AT='act';armed='';log='Cible : '+esc(uname(TG));adminView();return}
 if(d.k){armed='';const v=parseFloat($('#am').value);if(!(v>=0)){log='✕ Indique un montant';adminView();return}adm(d.k,v);return}
 if(d.ac){if(d.ac!==armed&&d.ac!=='del'&&d.ac!=='hclr')armed='';await acc(d.ac);return}
 if(d.c){if((d.c==='reset'||d.c==='clear')&&armed!==d.c){armed=d.c;log='Touche encore pour confirmer · '+(TG==='*'?'tous les comptes':esc(uname(TG)));adminView();return}armed='';run(d.c)}});
+sh.addEventListener('input',e=>{const i=e.target,sg=v=>(v>0?'+':v<0?'−':'')+Math.abs(v)+' %';
+ if(i.id==='ul')$('#ulv').textContent=sg(+i.value);else if(i.id==='cl')$('#clv').textContent=sg(+i.value);else if(i.id==='cp')$('#cpv').textContent=i.value+' %'});
 sh.addEventListener('change',e=>{const i=e.target;
  if(i.id==='tg'){TG=i.value;armed='';log='';adminView()}
  else if(i.dataset.hf){HF[i.dataset.hf]=i.value;HF.n=80;armed='';admHist()}});
@@ -783,7 +840,9 @@ function sfxLevel(){[523,659,784,1047,1319,1568].forEach((f,i)=>tone(f,.3,'trian
 function slotXY(i){const r=$('#stage').getBoundingClientRect(),R=129/340*r.width,a=(i*10+5)*Math.PI/180;return[r.left+r.width/2+R*Math.sin(a),r.top+r.height/2-R*Math.cos(a)]}
 function spark(x,y,c,n=1,s=2){const e=P.length===0;for(let i=0;i<n;i++)P.push({x,y,vx:(Math.random()-.5)*s,vy:(Math.random()-.5)*s,s:2+Math.random()*2.5,c,l:.9,d:.035,t:'o',g:0,r:0});if(e)loop()}
 function tick(k,s){tone(420+k*380,.035,'square',.02+k*.012);if(k>.9)tone(950,.05,'triangle',.035);const xy=slotXY(s);spark(xy[0],xy[1],k>.8?'#fff':'#3de0ff',2,3)}
-function boom(n,o={}){const r=$('#stage').getBoundingClientRect(),x=r.left+r.width/2,y=r.top+r.height/2,e=P.length===0,cs=o.c||['#ffd166','#ff9f1c','#ff4fa3','#3de0ff','#fff'];for(let i=0;i<n;i++){const a=Math.random()*6.28,v=4+Math.random()*9,k=Math.random();P.push({x,y,vx:Math.cos(a)*v,vy:Math.sin(a)*v-(o.up??5),s:2+Math.random()*5,c:cs[i%cs.length],l:1,d:.008+Math.random()*.012,t:k<.3?'o':k<.45?'s':'r',g:o.g??.35,r:Math.random()*6})}if(e)loop()}
+function boom(n,o={}){if(!o.c&&!o.k){const f=(S.eq||{}).fx;if(f==='f2')setTimeout(()=>boom(Math.round(n*.6),{k:1,up:9,c:FXC.f2}),350);if(f==='f3'&&n>=40)rain(Math.round(n/2));if(f==='f1')star(Math.round(n/2))}
+ const r=$('#stage').getBoundingClientRect(),x=r.left+r.width/2,y=r.top+r.height/2,e=P.length===0,cs=o.c||FXC[(S.eq||{}).fx]||FXC.f0;for(let i=0;i<n;i++){const a=Math.random()*6.28,v=4+Math.random()*9,k=Math.random();P.push({x,y,vx:Math.cos(a)*v,vy:Math.sin(a)*v-(o.up??5),s:2+Math.random()*5,c:cs[i%cs.length],l:1,d:.008+Math.random()*.012,t:k<.3?'o':k<.45?'s':'r',g:o.g??.35,r:Math.random()*6})}if(e)loop()}
+function star(n){const e=P.length===0;for(let i=0;i<n;i++)P.push({x:Math.random()*cv.width,y:-10-Math.random()*cv.height*.3,vx:3+Math.random()*4,vy:2+Math.random()*3,s:2+Math.random()*2,c:['#fff','#cfe9ff','#9ff0ff'][i%3],l:1.2,d:.01,t:'s',g:.05,r:0});if(e)loop()}
 function rain(n){const e=P.length===0;for(let i=0;i<n;i++)P.push({x:Math.random()*cv.width,y:-20-Math.random()*cv.height*.5,vx:(Math.random()-.5)*1.5,vy:2+Math.random()*3,s:4+Math.random()*4,c:['#ffd166','#ffb02e','#fff2c4'][i%3],l:1.4,d:.004,t:'o',g:.12,r:0});if(e)loop()}
 function loop(){cx.clearRect(0,0,cv.width,cv.height);if(S.fx===0){P=[];return}cx.globalCompositeOperation='lighter';P=P.filter(p=>p.l>0&&p.y<cv.height+40);P.forEach(p=>{p.x+=p.vx;p.y+=p.vy;p.vy+=p.g;p.vx*=.992;p.l-=p.d;p.r+=.2;cx.globalAlpha=Math.max(0,p.l);cx.fillStyle=p.c;if(p.t==='o'){cx.beginPath();cx.arc(p.x,p.y,p.s*.8,0,6.3);cx.fill()}else if(p.t==='s'){cx.strokeStyle=p.c;cx.lineWidth=1.6;cx.beginPath();cx.moveTo(p.x,p.y);cx.lineTo(p.x-p.vx*3,p.y-p.vy*3);cx.stroke()}else{cx.save();cx.translate(p.x,p.y);cx.rotate(p.r);cx.fillRect(-p.s/2,-p.s*.3,p.s,p.s*.6);cx.restore()}});cx.globalAlpha=1;cx.globalCompositeOperation='source-over';if(P.length)requestAnimationFrame(loop)}
 function flash(c,o=.5){const f=$('#fl');f.style.setProperty('--fc',c);f.style.setProperty('--fo',o);f.classList.remove('on');void f.offsetWidth;f.classList.add('on')}
@@ -987,18 +1046,63 @@ $('#mg').onclick=async e=>{const c=e.target.closest('.mc');if(!c||!MN.on||c.disa
   if(R.boom){c.classList.add('bad');c.textContent='🌑';got(r);mend(R)}
   else{c.classList.add('ok');c.textContent='✦';MN.k=R.k;tone(520+MN.k*50,.12,'triangle',.07);vib(8);if(!R.on){got(r);mend(R)}else mupd()}};
 
-/* boutique, classement, réglages */
-const SH=[
- {id:'a0',i:'🚀',t:'Fusée',d:'Avatar de départ',p:0,k:'a'},
- {id:'a1',i:'🦊',t:'Renard stellaire',d:'Avatar du classement',p:2500,k:'a'},
- {id:'a2',i:'🐉',t:'Dragon d’éclipse',d:'Avatar du classement',p:12000,k:'a'},
- {id:'a3',i:'👑',t:'Couronne',d:'Avatar du classement',p:40000,k:'a'},
- {id:'a4',i:'🌙',t:'Lune d’or',d:'Avatar du classement',p:100000,k:'a'},
- {id:'x1',i:'⚡',t:'Double XP',d:'×2 XP sur tes 20 prochaines mises',p:2000,k:'c',n:20},
- {id:'x2',i:'🌠',t:'Double XP longue durée',d:'×2 XP sur tes 100 prochaines mises',p:8000,k:'c',n:100}];
+/* boutique : skins (avatars, thèmes, dos de cartes, effets de gain) et boosts XP. Le catalogue et les prix viennent du serveur. */
+const KN={av:['🧑‍🚀','Avatars'],th:['🎨','Thèmes'],cb:['🂠','Dos de cartes'],fx:['🎆','Effets de gain'],xp:['⚡','Boosts XP']},KS={av:'Avatar',th:'Thème',cb:'Dos de cartes',fx:'Effet de gain'};
+const THM={t1:{bg:'#03121a',g:'#7dffb2',g2:'#3de0a0',v:'#2fb8ff',p:'#7d5cff',c:'#a0fff0',h:'#0d4a5a'},t2:{bg:'#14040f',g:'#ffb3e6',g2:'#ff4fa3',v:'#c45cff',p:'#ff6fb5',c:'#ffd0ea',h:'#5a1046'},t3:{bg:'#010a18',g:'#5ee7ff',g2:'#1fa2ff',v:'#2348ff',p:'#00c2a8',c:'#a8f4ff',h:'#06306a'},t4:{bg:'#140306',g:'#ff8a5c',g2:'#ff3d2e',v:'#c2185b',p:'#ff2e63',c:'#ffc2a8',h:'#5c0b1a'},t5:{bg:'#0d0903',g:'#ffe08a',g2:'#d4a017',v:'#8a6a1f',p:'#ffcf5c',c:'#fff3c4',h:'#4a3608'}};
+const CBK={c1:'repeating-linear-gradient(45deg,#0d3b66 0 4px,#3de0ff 4px 8px)',c2:'radial-gradient(circle at 50% 42%,#fff8e1 0 16%,rgba(255,248,225,.25) 17% 24%,transparent 25%),linear-gradient(160deg,#2b2b48,#0b0b1a)',c3:'radial-gradient(circle at 28% 30%,#ff4fa3 0 6%,transparent 30%),radial-gradient(circle at 72% 68%,#3de0ff 0 5%,transparent 28%),radial-gradient(circle at 60% 20%,#fff 0 2%,transparent 4%),linear-gradient(135deg,#1a0640,#05020b)'};
+const FXC={f0:['#ffd166','#ff9f1c','#ff4fa3','#3de0ff','#fff'],f1:['#fff','#cfe9ff','#9ff0ff','#ffd166'],f2:['#ff3d6e','#3dffa0','#3de0ff','#ffd166','#c45cff'],f3:['#ffd166','#ffb02e','#fff2c4','#ffe9a8']};
+function skin(){const q=S.eq||{},t=THM[q.th]||{},r=document.documentElement.style;let st=document.getElementById('skc');if(!st){st=document.createElement('style');st.id='skc';document.head.appendChild(st)}
+ [['--bg','bg'],['--gold','g'],['--gold2','g2'],['--vio','v'],['--pink','p'],['--cy','c']].forEach(([k,v])=>t[v]?r.setProperty(k,t[v]):r.removeProperty(k));
+ st.textContent=(t.h?`body{background:radial-gradient(90% 45% at 50% 0%,${t.h} 0%,transparent 70%) fixed,radial-gradient(80% 40% at 50% 100%,${t.h}88 0%,transparent 70%) fixed,${t.bg}!important}html{background:${t.bg}!important}`:'')+(CBK[q.cb]?`.cd.bk{background:${CBK[q.cb]}!important}`:'')}
+/* état du casino annoncé à tous : mode, chance globale, événement en cours */
+let CST={pf:.9,mode:'',luck:0,ev:null};
+function setCS(c){if(c)CST=c;S.pf=+CST.pf||.9;evb()}
+function evb(){const e=document.getElementById('evb');if(!e)return;const c=CST,ev=c.ev&&c.ev.until>Date.now()?c.ev:null,L=[];let bad=false;
+ if(c.mode==='w')L.push('🌟 <b>Mode jackpot</b> : toutes les parties sont gagnantes !');
+ if(c.mode==='l'){L.push('🌑 <b>Éclipse totale</b> : la banque gagne toutes les parties');bad=true}
+ if(+c.luck>0)L.push(`🍀 <b>Boost de chance</b> pour tous : +${c.luck} %`);
+ if(+c.luck<0){L.push(`🌑 <b>Malus de chance</b> pour tous : −${-c.luck} %`);bad=true}
+ let h=L.join(' · ');
+ if(ev){const p=[];if(+ev.luck>0)p.push('chance +'+ev.luck+' %');if(+ev.luck<0)p.push('chance −'+(-ev.luck)+' %');if(+ev.xp>1)p.push('XP ×'+String(+ev.xp).replace('.',','));if(+ev.bonus>1)p.push('bonus du jour ×'+String(+ev.bonus).replace('.',','));
+  const m=Math.max(1,Math.round((ev.until-Date.now())/60000));
+  h=`🎉 <b>${esc(ev.n)}</b>${p.length?' : '+p.join(' · '):''}<small>${ev.msg?esc(ev.msg)+' · ':''}encore ${m>=120?Math.round(m/60)+' h':m+' min'}</small>`+(h?'<small>'+h+'</small>':'');
+  if(+ev.luck<0)bad=true}
+ e.hidden=!h;e.innerHTML=h;e.classList.toggle('bad',bad)}
+setInterval(evb,30000);
+/* publicité : bannières AdSense et pub récompensée (configuration en haut de la page) */
+const ADS=window.ECLIPSE_ADS||{},LOCAL=!(CFG.url||'').trim();
+const adOn=()=>typeof ADS.rewarded==='function'||!!(ADS.rewarded&&ADS.client)||LOCAL;
+function adShopV(){if(!adOn()||!ME)return '';const n=+S.adn||0;
+ return `<h4>📺 Jetons gratuits</h4><div class='it'><span class='ic'>📺</span><div><b>Regarder une pub</b><small>+◈ 2 000 · ${n}/5 aujourd’hui</small></div><button class='b' data-ad='1'${n>=5?' disabled':''}>${n>=5?'Demain':'Regarder'}</button></div>`}
+function showAd(){/* true si la pub a été regardée jusqu’au bout */
+ if(typeof ADS.rewarded==='function')return Promise.resolve().then(()=>ADS.rewarded()).then(Boolean,()=>false);
+ if(ADS.rewarded&&ADS.client&&window.adBreak)return new Promise(ok=>{let v=false,done=false;const end=()=>{if(!done){done=true;ok(v)}};
+  adBreak({type:'reward',name:'jetons',beforeReward:s=>s(),adViewed:()=>{v=true},adDismissed:()=>{},adBreakDone:end});setTimeout(end,90000)});
+ if(LOCAL)return new Promise(ok=>{const d=document.createElement('div');d.id='adv';document.body.appendChild(d);let s=5;
+  const f=()=>{d.innerHTML=`<div>Pub de démonstration (serveur local)<b>${s}</b>En ligne, la vraie pub s’affichera ici.</div>`;if(s--<=0){d.remove();ok(true)}else setTimeout(f,1000)};f()});
+ return Promise.resolve(false)}
+async function adGo(b){if(busy){tell('Termine ta partie avant');return}b.disabled=true;b.textContent='Pub en cours…';
+ const v=await showAd();if(!v){draw();tell('Pub interrompue ou indisponible : pas de jetons cette fois');return}
+ let r;try{r=await api('adreward')}catch(e){draw();tell(e.message);return}
+ apply(r.me);tween();render();draw();flash('#ffd166',.4);sfxLevel();toast('📺 +◈ '+fmt(r.res.g)+' jetons, merci !')}
+function adsInit(){const slots=[['#adTop',ADS.top],['#adBot',ADS.bottom]];
+ if(!ADS.client){if(LOCAL)slots.forEach(([id])=>{const e=$(id);e.hidden=false;e.innerHTML='<small>Emplacement publicitaire (démo locale)</small>'});return}
+ const s=document.createElement('script');s.async=true;s.crossOrigin='anonymous';s.src='https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client='+encodeURIComponent(ADS.client);
+ if(ADS.rewarded)s.setAttribute('data-ad-frequency-hint','30s');document.head.appendChild(s);
+ window.adsbygoogle=window.adsbygoogle||[];window.adBreak=window.adConfig=function(o){window.adsbygoogle.push(o)};if(ADS.rewarded)adConfig({preloadAdBreaks:'on'});
+ slots.forEach(([id,slot])=>{if(!slot)return;const e=$(id);e.hidden=false;e.innerHTML=`<small>Publicité</small><ins class='adsbygoogle' style='display:block' data-ad-client='${esc(ADS.client)}' data-ad-slot='${esc(slot)}' data-ad-format='auto' data-full-width-responsive='true'></ins>`;try{window.adsbygoogle.push({})}catch(x){}})}
+setTimeout(adsInit,0);
 const ov2=$('#ov2'),sh2=$('#sh2');let PG='',LK='f';
 const on=k=>k==='mu'?!mute:k==='eco'?!!S.eco:S[k]!==0;
-function shopV(){return `<div class='hd'><h3>Boutique</h3><button class='b' data-x='1'>Fermer</button></div><div class='bl'>◈ ${fmt(S.bal)}<small>${S.xb>0?'⚡ XP ×2 : '+S.xb+' mises':''}</small></div><h4>💳 Recharger des jetons</h4>`+packsV()+`<h4>Avec tes jetons</h4>`+SH.map(it=>{const own=S.own[it.id],eq=it.k==='s'?S.sk===it.id:it.k==='a'?S.av===it.i:false;return `<div class='it'><span class='ic'>${it.i}</span><div><b>${it.t}</b><small>${it.d}</small></div><button class='b${eq?' on':''}' data-i='${it.id}'>${eq?'Équipé ✓':own&&it.k!=='c'?'Équiper':'◈ '+fmt(it.p)}</button></div>`}).join('')+`<div class='log' id='tl'></div>`}
+function shopV(){const w=WAL,it=w&&w.items||[],ex=w&&w.ex>Date.now(),q=S.eq||{};
+ let h=`<div class='hd'><h3>Boutique</h3><button class='b' data-x='1'>Fermer</button></div><div class='bl'>◈ ${fmt(S.bal)}<small>${S.xb>0?'⚡ XP ×2 : '+S.xb+' mises':'Skins purement cosmétiques : aucun avantage de jeu'}</small></div>`+adShopV();
+ if(!w)return h+`<p class='hint'>Chargement de la boutique…</p>`;if(w.err)return h+`<p class='hint'>✕ ${esc(w.err)}</p>`;
+ for(const k of ['av','th','cb','fx','xp']){const L=it.filter(x=>x.k===k);if(!L.length)continue;h+=`<h4>${KN[k][0]} ${KN[k][1]}</h4>`;
+  h+=L.map(x=>{const own=x.k!=='xp'&&(S.own[x.id]||x.ch===0),eq=q[x.k]===x.id,prem=x.c!=null,
+    sw=THM[x.id]?`<span class='sw3'>${['g','p','v'].map(c=>`<i style='background:${THM[x.id][c]}'></i>`).join('')}</span> `:'',
+    btn=eq?`<button class='b on' data-i='${x.id}'>Équipé ✓</button>`:own?`<button class='b' data-i='${x.id}'>Équiper</button>`:prem?`<button class='b eu' data-ei='${x.id}'${ex?' disabled':''}>${eur(+x.c)}</button>`:`<button class='b' data-i='${x.id}'>◈ ${fmt(+x.ch)}</button>`;
+   return `<div class='it${prem?' prem':''}'><span class='ic'>${x.i}</span><div><b>${sw}${esc(x.n)}</b><small>${k==='xp'?'×2 XP sur tes '+x.xn+' prochaines mises':prem?(own?'Skin premium · à toi':'Skin premium'):x.ch===0?'Offert':'Avec tes jetons'}</small></div>${btn}</div>`}).join('')}
+ return h+`<p class='hint'>Les skins premium s’achètent en euros, les autres avec les jetons gagnés en jouant. Aucun jeton n’est vendu : ils sont virtuels, sans valeur, et ne peuvent être ni achetés, ni retirés, ni échangés. ${ex?'⏸ Pause en cours : achats bloqués jusqu’au '+dt(w.ex)+'.':`Ta limite d’achats : ${eur(+w.lim)} sur 30 jours, il te reste ${eur(+w.left)}.`} <button class='lkb' data-o2='rg'>Limites, pause et historique</button></p><div class='log' id='tl'></div>`}
 let LB=null;
 async function lbLoad(){LB=null;try{LB=(await api('board',{k:LK})).rows||[]}catch(e){LB=[];toast('✕ '+e.message)}if(PG==='lb'&&!ov2.hidden)draw()}
 function lbV(){const r=(LB||[]).map(x=>({n:x.n,a:x.a,s:+x.s,l:NM[lvOf(x)],g:+x.g,me:x.me}));
@@ -1010,41 +1114,37 @@ function setV(){const t=(k,l,d)=>`<div class='tg'><div><b>${l}</b><small>${d}</s
   `<h4>Compte</h4><div class='ag'><button class='b' data-o2='me'>👤 Mon profil</button><button class='b' data-o2='rg'>🛡️ Jeu responsable</button><button class='b' data-out='1'>Se déconnecter</button></div><p class='hint'><a href='cgu.html' target='_blank' rel='noopener' style='color:var(--gold)'>Conditions d’utilisation</a> · Les jetons sont virtuels, sans valeur réelle et ne peuvent être ni retirés ni échangés.</p>`}
 const draw=()=>{sh2.innerHTML=PG==='shop'?shopV():PG==='pay'?payV():PG==='rg'?rgV():PG==='lb'?lbV():PG==='me'&&ME?meV():setV()};
 const tell=m=>{const e=$('#tl');if(e){e.style.color='var(--lose)';e.textContent=m}};
-async function buy(id){const it=SH.find(x=>x.id===id);if(!it)return;const owned=it.k!=='c'&&S.own[id];
+async function buy(id){const it=(WAL&&WAL.items||[]).find(x=>x.id===id);if(!it)return;const owned=it.k!=='xp'&&(S.own[id]||it.ch===0);
   if(!owned){if(busy){tell('Termine ta partie avant d’acheter');return}
-    if(S.bal<it.p){tell('Il te manque ◈ '+fmt(it.p-S.bal));vib([80,40,80]);tone(120,.25,'sawtooth',.06);return}}
+    if(S.bal<+it.ch){tell('Il te manque ◈ '+fmt(it.ch-S.bal));vib([80,40,80]);tone(120,.25,'sawtooth',.06);return}}
   let r;try{r=await api('shop',{id})}catch(e){tell(e.message);return}apply(r.me);
   if(owned)tone(660,.08,'triangle');else{tween();flash('#ffd166',.4);cb('#sh2',70);sfxLevel()}
   render();draw()}
-/* achat de jetons (paiement Stripe) et jeu responsable : limites, pause, historique des achats */
+/* achat de skins premium (paiement Stripe) et jeu responsable : limites, pause, historique des achats */
 const FNU=((CFG.url||'').trim()||location.origin).replace(/\/+$/,'')+'/functions/v1/';
 const eur=c=>(c%100?(c/100).toFixed(2).replace('.',','):String(c/100))+' €';
-const ST2={open:'paiement non terminé',paid:'payé',expired:'abandonné',refunded:'remboursé, jetons repris',disputed:'contesté, jetons repris'};
+const ST2={open:'paiement non terminé',paid:'payé',expired:'abandonné',refunded:'remboursé, skin retiré',disputed:'contesté, skin retiré'};
 let WAL=null,BUYP='',RGA='';
-async function walLoad(){try{WAL=await api('wallet')}catch(e){WAL={err:e.message,packs:[],rows:[]}}if(!ov2.hidden&&['shop','pay','rg'].includes(PG))draw()}
-function packsV(){const w=WAL;if(!w)return`<p class='hint'>Chargement des packs…</p>`;if(w.err)return`<p class='hint'>✕ ${esc(w.err)}</p>`;const ex=w.ex>Date.now();
- return w.packs.map(p=>`<div class='it'><span class='ic'>💠</span><div><b>${esc(p.n)}</b><small>◈ ${fmt(p.ch)} jetons virtuels</small></div><button class='b' data-pk='${esc(p.id)}'${ex||+p.c>+w.left?' disabled':''}>${eur(+p.c)}</button></div>`).join('')+
- `<p class='hint'>${ex?'⏸ Pause en cours : achats bloqués jusqu’au '+dt(w.ex)+'.':`Ta limite : ${eur(+w.lim)} sur 30 jours, il te reste ${eur(+w.left)}.`} <button class='lkb' data-o2='rg'>Limites, pause et historique</button></p>
- <p class='hint'>Les jetons achetés sont virtuels : ils ne peuvent être ni retirés, ni échangés, ni convertis en argent.</p>`}
-function payV(){const w=WAL,p=w&&w.packs.find(x=>x.id===BUYP);if(!p)return shopV();
- return `<div class='hd'><h3>Paiement</h3><button class='b' data-o2='shop'>Retour</button></div><div class='bl'>◈ ${fmt(p.ch)}<small>${esc(p.n)} · ${eur(+p.c)} TTC</small></div>
- <ul class='pl'><li>Jetons <b>virtuels</b>, utilisables seulement dans Éclipse.</li><li>Ils ne peuvent <b>jamais</b> être retirés, échangés ni convertis en argent.</li><li>Livrés tout de suite sur le compte <b>${esc(NAME)}</b>.</li></ul>
- <label class='ck'><input type='checkbox' id='pck'><span>Je demande la livraison immédiate des jetons et je reconnais perdre mon droit de rétractation de 14 jours pour ce contenu numérique. J’accepte les <a href='cgu.html' target='_blank' rel='noopener' style='color:var(--gold)'>conditions d’utilisation</a>.</span></label>
+async function walLoad(){try{WAL=await api('wallet')}catch(e){WAL={err:e.message,items:[],rows:[]}}if(!ov2.hidden&&['shop','pay','rg'].includes(PG))draw()}
+function payV(){const w=WAL,p=w&&(w.items||[]).find(x=>x.id===BUYP&&x.c!=null);if(!p)return shopV();
+ return `<div class='hd'><h3>Paiement</h3><button class='b' data-o2='shop'>Retour</button></div><div class='bl'>${p.i} ${esc(p.n)}<small>${KS[p.k]||'Skin'} premium · ${eur(+p.c)} TTC</small></div>
+ <ul class='pl'><li>Skin <b>purement cosmétique</b> : il ne donne <b>aucun jeton</b> ni aucun avantage de jeu.</li><li>Il ne peut être ni revendu, ni échangé, ni converti en argent.</li><li>Débloqué et équipé tout de suite sur le compte <b>${esc(NAME)}</b>.</li></ul>
+ <label class='ck'><input type='checkbox' id='pck'><span>Je demande la livraison immédiate de ce skin et je reconnais perdre mon droit de rétractation de 14 jours pour ce contenu numérique. J’accepte les <a href='cgu.html' target='_blank' rel='noopener' style='color:var(--gold)'>conditions d’utilisation</a>.</span></label>
  <button class='b wide pay' data-paygo='1'>Payer ${eur(+p.c)} avec Stripe</button>
  <p class='hint'>Paiement sécurisé par Stripe : Éclipse ne voit jamais ta carte. Après cet achat, il te restera ${eur(Math.max(+w.left-p.c,0))} sur ta limite de 30 jours.</p><div class='log' id='tl'></div>`}
 function rgV(){const w=WAL,bx=(l,v)=>`<div class='sx'><small>${l}</small><b>${v}</b></div>`;let h=`<div class='hd'><h3>Jeu responsable</h3><button class='b' data-x='1'>Fermer</button></div>`;
  if(!w)return h+`<p class='hint'>Chargement…</p>`;if(w.err)return h+`<p class='hint'>✕ ${esc(w.err)}</p>`;const ex=w.ex>Date.now();
- h+=`<h4>Limite d’achats sur 30 jours</h4><div class='sg'>${bx('Dépensé',eur(+w.spent))}${bx('Il te reste',eur(+w.left))}</div>
+ h+=`<h4>Limite d’achats de skins sur 30 jours</h4><div class='sg'>${bx('Dépensé',eur(+w.spent))}${bx('Il te reste',eur(+w.left))}</div>
  <div class='seg three'>${w.lims.map(v=>`<button class='b${v===+w.lim?' on':''}' data-lim='${v}'>${eur(v)}</button>`).join('')}</div>
  <p class='hint'>${w.next?`Hausse à ${eur(+w.next)} prévue le ${dt(w.at)}. `:''}Une baisse s’applique tout de suite. Une hausse ne s’applique qu’au bout de 7 jours.</p>
  <h4>Faire une pause</h4>${ex?`<p class='hint'>⏸ Pause en cours jusqu’au ${dt(w.ex)}.</p>`:''}<div class='seg three'>${[[1,'24 h'],[7,'7 jours'],[30,'30 jours'],[90,'3 mois'],[182,'6 mois']].map(([d,l])=>`<button class='b${RGA===''+d?' on':''}' data-pz='${d}'>${RGA===''+d?'Confirmer ?':l}</button>`).join('')}</div>
- <p class='hint'>Pendant une pause, tu ne peux ni jouer, ni prendre le bonus, ni acheter de jetons. Une pause ne peut pas être raccourcie, même par l’admin.</p>
- <h4>Mes achats</h4>`+(w.rows.length?w.rows.map(x=>`<div class='it'><span class='ic'>${x.s==='paid'?'💠':x.s==='refunded'||x.s==='disputed'?'↩️':'⌛'}</span><div><b>${esc(x.n)} · ◈ ${fmt(x.ch)}</b><small>${dt(x.t)} · ${ST2[x.s]||x.s}</small></div><em>${eur(+x.c)}</em></div>`).join(''):`<p class='hint'>Aucun achat pour l’instant.</p>`)+
+ <p class='hint'>Pendant une pause, tu ne peux ni jouer, ni prendre le bonus, ni regarder de pub récompensée, ni acheter de skins. Une pause ne peut pas être raccourcie, même par l’admin.</p>
+ <h4>Mes achats</h4>`+(w.rows.length?w.rows.map(x=>`<div class='it'><span class='ic'>${x.s==='paid'?'🎨':x.s==='refunded'||x.s==='disputed'?'↩️':'⌛'}</span><div><b>${esc(x.n)}</b><small>${dt(x.t)} · ${ST2[x.s]||x.s}</small></div><em>${eur(+x.c)}</em></div>`).join(''):`<p class='hint'>Aucun achat pour l’instant.</p>`)+
  `<h4>Besoin d’en parler ?</h4><p class='hint'>Si le jeu prend trop de place, de l’aide gratuite et anonyme existe : <b>Joueurs Info Service, 09 74 75 13 13</b> (appel non surtaxé, 7 j/7) · <a href='https://www.joueurs-info-service.fr' target='_blank' rel='noopener' style='color:var(--gold)'>joueurs-info-service.fr</a></p><div class='log' id='tl'></div>`;
  return h}
 async function payGo(b){if(!$('#pck').checked){tell('Coche la case pour continuer');vib([80,40,80]);return}if(busy){tell('Termine ta partie avant de payer');return}
  b.disabled=true;b.textContent='Ouverture du paiement sécurisé…';let r,j=null;
- try{r=await fetch(FNU+'checkout',{method:'POST',headers:Object.assign({'Content-Type':'application/json',apikey:CFG.key||''},/^eyJ/.test(CFG.key||'')?{Authorization:'Bearer '+CFG.key}:{}),body:JSON.stringify({tok:TOK,pack:BUYP,consent:true})});j=await r.json()}catch(e){}
+ try{r=await fetch(FNU+'checkout',{method:'POST',headers:Object.assign({'Content-Type':'application/json',apikey:CFG.key||''},/^eyJ/.test(CFG.key||'')?{Authorization:'Bearer '+CFG.key}:{}),body:JSON.stringify({tok:TOK,item:BUYP,consent:true})});j=await r.json()}catch(e){}
  if(r&&r.ok&&j&&j.url){try{sessionStorage.setItem('ecl_pay',String(j.pid))}catch(e){}location.href=j.url;return}
  b.disabled=false;b.textContent='Réessayer';tell((j&&j.message)||'Le paiement est indisponible pour le moment, réessaie plus tard');walLoad()}
 async function setLim(v){let w;try{w=await api('setlim',{lim:v})}catch(e){tell(e.message);return}WAL=w;draw();const e=$('#tl');if(e){e.style.color='var(--win)';e.textContent=w.next?'✓ Hausse enregistrée : elle s’appliquera dans 7 jours':'✓ Nouvelle limite : '+eur(+w.lim)}}
@@ -1053,19 +1153,19 @@ async function pauseGo(d){if(RGA!==d){RGA=d;draw();return}RGA='';let r;try{r=awa
 async function afterPay(){const a=new URLSearchParams(location.search).get('achat');if(!a)return;try{history.replaceState(null,'',location.pathname)}catch(e){}
  let pid='';try{pid=sessionStorage.getItem('ecl_pay')||'';sessionStorage.removeItem('ecl_pay')}catch(e){}
  if(a!=='ok'){toast('Paiement annulé : rien n’a été débité');return}
- toast('✓ Paiement reçu, tes jetons arrivent…');if(!pid)return;
- /* le crédit arrive par le webhook Stripe, en général en quelques secondes : on surveille cet achat */
+ toast('✓ Paiement reçu, ton skin arrive…');if(!pid)return;
+ /* le skin est débloqué par le webhook Stripe, en général en quelques secondes : on surveille cet achat */
  for(let i=0;i<15;i++){await new Promise(r=>setTimeout(r,i?2500:600));let w;try{w=await api('wallet')}catch(e){continue}
   const x=(w.rows||[]).find(y=>''+y.id===pid);if(!x||x.s!=='paid')continue;
-  WAL=w;try{const r=await api('me');apply(r.me)}catch(e){}tween();render();flash('#ffd166',.5);cb('.bal',120);sfxLevel();
-  toast('💠 +◈ '+fmt(x.ch)+' jetons ajoutés à ton compte. Merci !');return}
- toast('Paiement en cours de validation : tes jetons apparaîtront dans quelques minutes.')}
+  WAL=w;try{const r=await api('me');apply(r.me)}catch(e){}render();flash('#ffd166',.5);boom(90);sfxLevel();
+  toast('🎨 '+x.n+' débloqué et équipé. Merci !');return}
+ toast('Paiement en cours de validation : ton skin apparaîtra dans quelques minutes.')}
 function tgl(k){if(k==='mu'){mute=!mute;S.mu=mute}else if(k==='eco')S.eco=!S.eco;else S[k]=S[k]===0?1:0;tone(660,.05,'triangle');vib(8);save();render();draw()}
 document.querySelectorAll('.dock button').forEach(b=>b.onclick=()=>{PG=b.dataset.o;RGA='';tone(620,.05,'triangle');if(PG==='lb'){LB=null;lbLoad()}if(PG==='shop'&&ME)walLoad();draw();ov2.hidden=false});
 ov2.onclick=e=>{if(e.target===ov2)ov2.hidden=true};
 sh2.addEventListener('click',e=>{const t=e.target.closest('button');if(!t)return;const d=t.dataset;if(d.x)ov2.hidden=true;else if(d.i)buy(d.i);else if(d.l){LK=d.l;LB=null;draw();lbLoad()}else if(d.s)tgl(d.s);
   else if(d.lay){setLay(d.lay);draw()}else if(d.o2){PG=d.o2;RGA='';if(PG==='rg'||PG==='shop')walLoad();draw()}else if(d.out)logout();else if(d.pw)chpw()
-  else if(d.pk){BUYP=d.pk;PG='pay';tone(660,.05,'triangle');draw()}else if(d.paygo)payGo(t);else if(d.lim)setLim(+d.lim);else if(d.pz)pauseGo(d.pz)});
+  else if(d.ei){BUYP=d.ei;PG='pay';tone(660,.05,'triangle');draw()}else if(d.ad)adGo(t);else if(d.paygo)payGo(t);else if(d.lim)setLim(+d.lim);else if(d.pz)pauseGo(d.pz)});
 $('#mu').onclick=()=>{mute=!mute;S.mu=mute;save();render()};
 
 function mine(){
@@ -1093,7 +1193,7 @@ let tt;function toast(m){const e=$('#toast');e.textContent=m;e.classList.add('on
 
 /* après chaque partie : succès débloqués (payés par le serveur), bandeau et dernières parties rafraîchis */
 function post(a){(a||[]).forEach((x,n)=>setTimeout(()=>{toast(`${x.i} Succès débloqué : ${x.t} · +◈ ${fmt(x.r)}`);sfxLevel();flash('#8b5cff',.35)},300+n*1800));setTimeout(refresh,500)}
-let rq=false;async function refresh(){if(rq)return;rq=true;try{const f=await api('feed');FEED=f.rows||[];ticker();if(ME){MYH=await api('myhist');act()}}catch(e){}rq=false}
+let rq=false;async function refresh(){if(rq)return;rq=true;try{const f=await api('feed');FEED=f.rows||[];if(f.cs){setCS(f.cs);render()}ticker();if(ME){MYH=await api('myhist');act()}}catch(e){}rq=false}
 /* bandeau des gains : les vraies victoires de tous les joueurs */
 function ticker(){const w=FEED;let k,n;
  if(!w.length){k='<span>✦ Aucun gain pour l’instant : lance une partie et ton nom apparaîtra ici !</span>';n=1}

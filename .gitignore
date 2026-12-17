@@ -1,0 +1,6 @@
+node_modules/
+# ancienne version locale, gardée seulement sur ce PC
+original-v3.html
+# secrets éventuels
+.env
+*.local
